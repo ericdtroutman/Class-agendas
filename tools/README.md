@@ -10,4 +10,5 @@ Run from the repo root. Python 3 with pypdf. The feed link lives only in the pro
 | `student_copy.py SOURCE "Name" OUT_DIR` | Student Copy PDF: drops the answer key / teacher pages and everything after. |
 | `make_week.py spec.json OUT_DIR` | Builds and checks a week's .imscc from a short spec; prints the table for Eric and the next notebook number. Re-lists every earlier imported notebook item from `notebook_ledger.json` (Canvas drops module items missing from a new import) and adds this week's. Commit the ledger after every build. |
 | `link_agenda.py FEED [--write]` | Links Canvas items, SOLVEs and Ticket Ins on both agenda pages; lists anything it couldn't place. |
+| `check_agenda.py` | Checks both agenda pages for easy-to-miss mistakes (a unit missing from the list, weekend or repeated dates, broken links, a missing "If you missed it", a stale "Last updated") and names the day. Only reads. Run it after adding a week, before committing. |
 | `build_week.py` | The Common Cartridge builder `make_week.py` uses. |
