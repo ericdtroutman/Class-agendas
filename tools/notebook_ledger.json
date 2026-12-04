@@ -151,6 +151,54 @@
       "content_type": "Assignment",
       "item_id": "g2de3031518a4bbfc669566dfcc1e8290",
       "ref_id": "g32c09b11f8ffb52f5e4f39b12740bf41"
+    },
+    {
+      "week_id": "2026-12-07",
+      "num": 28,
+      "title": "28. 12/8 Ticket In",
+      "content_type": "Assignment",
+      "item_id": "gfd0e623561f37715cd08dbc03d4c7237",
+      "ref_id": "g72e3cf53fba3e150306de6584023186f"
+    },
+    {
+      "week_id": "2026-12-07",
+      "num": 29,
+      "title": "29. Signal Delay Lab Sheet",
+      "content_type": "Assignment",
+      "item_id": "g0c69bc804bade35c5eca8cb0ba4b54bb",
+      "ref_id": "g90c996a700d81f1fdd9be13da2eb3986"
+    },
+    {
+      "week_id": "2026-12-07",
+      "num": 30,
+      "title": "30. 12/9 Ticket In",
+      "content_type": "Assignment",
+      "item_id": "gf082c8e1cde000b22c3f296e0caab9cf",
+      "ref_id": "g8b49263a2cbb7d84f6a80122fb38092d"
+    },
+    {
+      "week_id": "2026-12-07",
+      "num": 31,
+      "title": "31. Welcome to Mars Guided Notes",
+      "content_type": "Assignment",
+      "item_id": "ge18b0582b9756c29e7e6b212e633be3f",
+      "ref_id": "g560f599ae95810e45d7998bc61d9b3ec"
+    },
+    {
+      "week_id": "2026-12-07",
+      "num": 32,
+      "title": "32. Adapt the Habitat",
+      "content_type": "Assignment",
+      "item_id": "g565f681cc1d7153429fb59a89d2a43e6",
+      "ref_id": "g00a54092f39429bfc97ef33fec097a19"
+    },
+    {
+      "week_id": "2026-12-07",
+      "num": 33,
+      "title": "33. Storm Alert",
+      "content_type": "Assignment",
+      "item_id": "g6c758ed4fee10a0c47ca2db8077badcd",
+      "ref_id": "g3cf1944e58dcd805a597680fd8d9f494"
     }
   ],
   "ess": [
@@ -239,6 +287,46 @@
       "content_type": "Assignment",
       "item_id": "gad4c84e21019422375b1924aa6e0e232",
       "ref_id": "g8f293e34bc478d65117075316ee934ee"
+    },
+    {
+      "week_id": "2026-12-07",
+      "num": 23,
+      "title": "23. The Eclipse Over Buffalo and Earth From the Moon",
+      "content_type": "Assignment",
+      "item_id": "g44894b8c4c966fb10948399124bd8c0f",
+      "ref_id": "gf135dd71cf5959fb559c3e58356bea9d"
+    },
+    {
+      "week_id": "2026-12-07",
+      "num": 24,
+      "title": "24. Tide Detectives",
+      "content_type": "Assignment",
+      "item_id": "g01038fd2dcf297271b0d8e1796b6da62",
+      "ref_id": "gf239191865168b9a1ea543c72fd75b3f"
+    },
+    {
+      "week_id": "2026-12-07",
+      "num": 25,
+      "title": "25. From Dust to Planets",
+      "content_type": "Assignment",
+      "item_id": "gb6cae550c94429e46c46dc1273f0770d",
+      "ref_id": "g8431df2b6a80995fe3ac6aae2cdca5dc"
+    },
+    {
+      "week_id": "2026-12-07",
+      "num": 26,
+      "title": "26. Learning Guide: Formation and Early History",
+      "content_type": "Assignment",
+      "item_id": "g9d5b5d675af2106f455084fb282e0135",
+      "ref_id": "gd39bfa91575bb236953494d222503751"
+    },
+    {
+      "week_id": "2026-12-07",
+      "num": 27,
+      "title": "27. Make the Moon Lab",
+      "content_type": "Assignment",
+      "item_id": "geacdc25189b724c97eb1755a329f7da4",
+      "ref_id": "g4621a5d9a4129c028d4853d0d9e8d8ac"
     }
   ]
 }
