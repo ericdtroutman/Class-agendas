@@ -37,6 +37,8 @@ SWAPS = {
     "2026-11-30": "Electives Expo, no ESS class (same day as hers, not shifted); her 11/24 Buffalo House + Anchor Chart were done 11/20-11/24 (Eric, 11/20)",
     "2026-12-01": "Unearthing Mars Investigation day 1 (moved from 11/20 for supplies); her row here is the Expo (Eric, 11/20)",
     "2026-12-02": "Finish Unearthing Mars (due 12/3), then her 12/1 (Shortest Day review + start LG3); normal one-day shift resumes 12/3 (Eric, 11/20)",
+    "2026-12-11": "Paper SOLVE, Formation and Early History interactive review, then her sub-day sheet The Rock That Hit a Car in New York; Make the Moon Lab moved to 12/14 (Eric, 12/11)",
+    "2026-12-14": "Make the Moon Lab (her 12/10, moved from 12/11); her 12/11 row (LG review, Anchor Chart, Mastery Check) waits for her re-plan after her sub day (Eric, 12/11)",
 }
 
 
