@@ -38,7 +38,7 @@ SWAPS = {
     "2026-12-01": "Unearthing Mars Investigation day 1 (moved from 11/20 for supplies); her row here is the Expo (Eric, 11/20)",
     "2026-12-02": "Finish Unearthing Mars (due 12/3), then her 12/1 (Shortest Day review + start LG3); normal one-day shift resumes 12/3 (Eric, 11/20)",
     "2026-12-11": "Paper SOLVE, Formation and Early History interactive review, then her sub-day sheet The Rock That Hit a Car in New York; Make the Moon Lab moved to 12/14 (Eric, 12/11)",
-    "2026-12-14": "Make the Moon Lab (her 12/10, moved from 12/11); her 12/11 row (LG review, Anchor Chart, Mastery Check) waits for her re-plan after her sub day (Eric, 12/11)",
+    "2026-12-14": "Make the Moon Lab (her 12/10, moved from 12/11); her 12/11 row (LG review, Anchor Chart, Mastery Check) moves to her Mon 12/14 = Eric's Tue 12/15, so the normal one-day shift continues from 12/15 once she re-plans (Eric, 12/11)",
 }
 
 
