@@ -25,6 +25,16 @@ REGENTS = [("2027-01-25", "2027-01-29"), ("2027-06-14", "2027-06-25")]
 OVERRIDES = {
     "2026-10-29": "2026-11-02",  # her Cluster/Test Review moved to his Monday
     "2026-10-30": "2026-10-30",  # Halloween Carbon Cycle Activity stays on 10/30
+    # Eric, 12/17: The Martian started 12/17, so 12/17-12/23 run on her own dates
+    # (her 12/22 PTO sheet lands on 12/22, when Eric is out too), and her 12/16
+    # (Same Place, Two Telescopes + start the Light and Spectra Learning Guide) moves to 1/4.
+    # Normal one-day shift resumes 1/5 (her 1/4 = his 1/5).
+    "2026-12-16": "2027-01-04",
+    "2026-12-17": "2026-12-17",
+    "2026-12-18": "2026-12-18",
+    "2026-12-21": "2026-12-21",
+    "2026-12-22": "2026-12-22",
+    "2026-12-23": "2026-12-23",
 }
 
 # his date -> what he did instead of her lesson (on purpose).
@@ -39,6 +49,8 @@ SWAPS = {
     "2026-12-02": "Finish Unearthing Mars (due 12/3), then her 12/1 (Shortest Day review + start LG3); normal one-day shift resumes 12/3 (Eric, 11/20)",
     "2026-12-11": "Paper SOLVE, Formation and Early History interactive review, then her sub-day sheet The Rock That Hit a Car in New York; Make the Moon Lab moved to 12/14 (Eric, 12/11)",
     "2026-12-14": "Make the Moon Lab (her 12/10, moved from 12/11); her 12/11 row (LG review, Anchor Chart, Mastery Check) moves to her Mon 12/14 = Eric's Tue 12/15, so the normal one-day shift continues from 12/15 once she re-plans (Eric, 12/11); Eric cut that row on 12/15 (no LG review, Anchor Chart pages 8-9 or Formation Mastery Check) so the class stays on her shifted plan: Cluster Practice 12/15, Unit 3 Test 12/16 (Eric, 12/15)",
+    "2026-12-17": "Started The Martian with the viewing guide (her 12/17), a day early; her 12/16 Two Telescopes + Learning Guide moved to 1/4 (Eric, 12/17)",
+    "2027-01-04": "Her 12/16 (Same Place, Two Telescopes + start Learning Guide: Light, Spectra), moved past break; her 12/23 Martian day is already done (Eric, 12/17)",
 }
 
 
@@ -80,7 +92,7 @@ def his_date(her):
 def her_date(his):
     """Eric's date -> her plan date (None if no plan day maps there)."""
     his = his if isinstance(his, date) else date.fromisoformat(his)
-    d = his - timedelta(days=14)
+    d = his - timedelta(days=30)  # wide enough for a day moved past break
     while d <= his:
         if is_class_day(d) and his_date(d) == his:
             return d
